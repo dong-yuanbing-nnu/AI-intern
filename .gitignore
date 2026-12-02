@@ -1,2 +1,3 @@
 main.py
 .streamlit/secrets.toml
+rag/embeddings.json
